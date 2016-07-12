@@ -4,8 +4,18 @@
 
 [Client Requirements](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client-Requirements)
 
-Timeline
+[Timeline](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Timeline)
 
-Work Breakdown Structure
+[Work Breakdown Structure](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Work-Breakdown-Structure)
 
-Deliverables
+[Deliverables](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Deliverables
+
+
+***
+
+## Additional Resources
+
+Tools Used
+
+- Box.com
+- Slack.com
