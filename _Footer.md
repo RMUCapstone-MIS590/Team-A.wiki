@@ -1,1 +1,0 @@
-[Slack Channel](https://rmucapstone.slack.com/)
