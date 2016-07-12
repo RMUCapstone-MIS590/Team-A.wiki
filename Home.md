@@ -1,6 +1,6 @@
 ## Wikis 
 
-(web sites to which anyone can add new or edit existing content) can also be useful for issue tracking, but their true value lies in knowledge management [using a wiki to collate the rough technical documentation provided by  team members can work very effectively].
+**Wikis** - (web sites to which anyone can add new or edit existing content) can also be useful for issue tracking, but their true value lies in knowledge management [using a wiki to collate the rough technical documentation provided by  team members can work very effectively].
 
 
 
