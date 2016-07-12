@@ -8,7 +8,7 @@
 
 [Work Breakdown Structure](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Work-Breakdown-Structure)
 
-[Deliverables](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Deliverables
+[Deliverables](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Deliverables)
 
 
 ***
