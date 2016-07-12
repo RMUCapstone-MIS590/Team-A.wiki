@@ -1,5 +1,7 @@
 <h2>Work Breakdown Structure</h2>
 
+> Not every line item will be in the final WBS
+
 <table class="template75">
   <tr>
     <th>Level 1</th>
