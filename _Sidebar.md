@@ -11,6 +11,13 @@
 [Deliverables](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Deliverables)
 
 
+---
+
+## Plans
+
+[Communication Plan](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Communication-Plan)
+
+
 ***
 
 ## Additional Resources
