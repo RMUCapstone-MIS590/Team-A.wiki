@@ -8,4 +8,4 @@ Timeline
 
 Work Breakdown Structure
 
-Final Deliverables
+Deliverables
