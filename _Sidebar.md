@@ -20,9 +20,9 @@
 
 ***
 
-## Additional Resources
+### Additional Resources
 
-Tools Used
+**Tools Used**
 
 - Box.com
 - Slack.com
