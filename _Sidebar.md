@@ -1,6 +1,6 @@
 [Class and Project Overview](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Class-and-Project-Overview)
 
-Client
+[Client](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client)
 
 Client Requirements
 
