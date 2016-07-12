@@ -13,7 +13,7 @@
 
 ---
 
-## Plans
+### Plans
 
 [Communication Plan](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Communication-Plan)
 
