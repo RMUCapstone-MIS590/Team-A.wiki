@@ -24,6 +24,9 @@
 
 ### Additional Resources
 
+[GitHub Repo Checklist](https://github.com/RMUCapstone-MIS590/Team-A/wiki/GitHub-Repo-Checklist)
+
+
 **Tools Used**
 
 - Box.com
