@@ -4,6 +4,8 @@
 
 [Client Requirements](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client-Requirements)
 
+- [Date: 2016-JULY-2016](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Date:-2016---JULY---20)
+
 [Timeline](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Timeline)
 
 [Work Breakdown Structure](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Work-Breakdown-Structure)
