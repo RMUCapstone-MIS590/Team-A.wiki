@@ -2,7 +2,7 @@
 
 [Client](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client)
 
-[Client Requirements](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client-Requirements)
+Client Requirements
 
 - [Date: 2016-JULY-2016](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Date:-2016---JULY---20)
 
