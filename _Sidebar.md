@@ -15,6 +15,11 @@
 [Deliverables](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Deliverables)
 
 
+## Meeting Minutes
+### 2016
+- August
+ - [Wednesday the 27th](https://github.com/RMUCapstone-MIS590/Team-A/wiki/27th-(Wednesday))
+
 ---
 
 ### Plans
