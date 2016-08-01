@@ -33,7 +33,7 @@ Met with Dana and discussed her goals for her site and business
 
 * Dana, isn’t opposed to a revamp of the site in terms of colors and layout, pictures, etc… (aesthetics)
 
-* She does want to keep her current logo.
+* [X] She does want to keep her current logo.
 
  
 ## CURRENT GOALS FOR HER BUSINESS
