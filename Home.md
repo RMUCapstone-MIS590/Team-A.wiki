@@ -2,6 +2,7 @@
 * [Class and Project Overview] (https://github.com/RMUCapstone-MIS590/Team-A/wiki/Class-and-Project-Overview)
 * [Client] (https://github.com/RMUCapstone-MIS590/Team-A/wiki/Client)
 * Client Requirements
+  * [2016-JULY-20](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Date:-2016---JULY---20)
 * [Platform and Framework](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Platform-and-Framework)
 * Meeting Minutes
  * 2016-August
