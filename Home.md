@@ -1,5 +1,5 @@
 # Table of Content
-* Class and Project Overview
+* [Class and Project Overview] (https://github.com/RMUCapstone-MIS590/Team-A/wiki/Class-and-Project-Overview)
 * Client
 * Client Requirements
 * [Platform and Framework](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Platform-and-Framework)
