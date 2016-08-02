@@ -4,7 +4,8 @@
 * Client Requirements
 * [Platform and Framework](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Platform-and-Framework)
 * Meeting Minutes
- * 
+ * 2016-August
+   * [Wednesday (27th)](https://github.com/RMUCapstone-MIS590/Team-A/wiki/27th-(Wednesday))
 
 
 
