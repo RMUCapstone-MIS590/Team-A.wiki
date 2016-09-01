@@ -9,6 +9,7 @@
    * [Wednesday (27th)](https://github.com/RMUCapstone-MIS590/Team-A/wiki/27th-(Wednesday))
  * **2016-August**
    * [Tuesday (24th)](https://github.com/RMUCapstone-MIS590/Team-A/wiki/24th-Tuesday)
+* [WooCommerce Database](https://github.com/RMUCapstone-MIS590/Team-A/wiki/WooCommerce-Database)
 
 
 
