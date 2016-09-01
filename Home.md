@@ -10,6 +10,7 @@
  * **2016-August**
    * [Tuesday (24th)](https://github.com/RMUCapstone-MIS590/Team-A/wiki/24th-Tuesday)
 * [WooCommerce Database](https://github.com/RMUCapstone-MIS590/Team-A/wiki/WooCommerce-Database)
+ * [Customer Data](https://github.com/RMUCapstone-MIS590/Team-A/wiki/Customer-Data)
 
 
 
